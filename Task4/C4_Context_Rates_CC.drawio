@@ -1,0 +1,31 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36" version="28.2.7">
+  <diagram name="Контекст" id="3d6f5cc5-29b5-43f8-b0e1-fde52ef73fb0">
+    <mxGraphModel dx="1397" dy="793" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1920" pageHeight="1080" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="00aa0d74-0001-413b-83e2-170f86d8366d" value="Реестр ставок (Банк)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="370" y="50" width="260" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="841f8215-b68e-427e-92ef-96974f3d6254" value="Публикатор ставок&#xa;(Batch/Service)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="360" y="210" width="280" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="3bd56c66-de3a-42b8-800a-0078727ae5f6" value="Внутренний КЦ" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="530" y="480" width="260" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="30b4154f-456c-4f08-bab0-e296538c859c" value="Партнёрский КЦ (внешний)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="220" y="460" width="260" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="46ef0cd1-e83b-4242-b3c3-c71192e61493" value="События/пуллинг" style="endArrow=classic;html=1;" parent="1" source="00aa0d74-0001-413b-83e2-170f86d8366d" target="841f8215-b68e-427e-92ef-96974f3d6254" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="347daca9-f6e2-4a88-89f8-d398c07bf201" value="REST pull / реплика" style="endArrow=classic;html=1;" parent="1" source="841f8215-b68e-427e-92ef-96974f3d6254" target="3bd56c66-de3a-42b8-800a-0078727ae5f6" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="9ae05451-24f4-4466-ba54-43ef8cffb544" value="Файл CSV/JSON + подпись" style="endArrow=classic;html=1;" parent="1" source="841f8215-b68e-427e-92ef-96974f3d6254" target="30b4154f-456c-4f08-bab0-e296538c859c" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

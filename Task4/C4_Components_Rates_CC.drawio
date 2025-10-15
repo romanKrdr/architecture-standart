@@ -1,0 +1,31 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36" version="28.2.7">
+  <diagram name="Компоненты" id="d508000a-0bc0-4b20-8a29-f69e4f0b78cc">
+    <mxGraphModel dx="1397" dy="793" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1920" pageHeight="1080" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="ae9813aa-ff24-4720-ae5c-f559cfd19be4" value="Реестр ставок&#xa;CRUD, версии, RBAC" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="390" y="90" width="300" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="f542f8e7-1b28-4661-8e19-7487f6c1dcd0" value="Публикатор ставок&#xa;Планировщик, подпись, журнал" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="380" y="310" width="320" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="cac602f4-a408-45c0-8648-eee09d915c81" value="КЦ Read-Store (PostgreSQL)&lt;br&gt;Кэш ставок, импортер" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="590" y="610" width="300" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="8de1d0b7-aa48-457d-b343-15abdcc9a616" value="Партнёр CC&#xa;Импорт файла, валидация" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="200" y="610" width="300" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="31e6f938-3d41-43f1-b167-397f65c2a6eb" value="CDC/пуллинг" style="endArrow=classic;html=1;" parent="1" source="ae9813aa-ff24-4720-ae5c-f559cfd19be4" target="f542f8e7-1b28-4661-8e19-7487f6c1dcd0" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c9e9fac8-a6c3-47fb-a33d-ebbff07c3a20" value="REST/Batch" style="endArrow=classic;html=1;" parent="1" source="f542f8e7-1b28-4661-8e19-7487f6c1dcd0" target="cac602f4-a408-45c0-8648-eee09d915c81" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dfc39967-6b66-4775-9bd8-eb53af48a0e0" value="Файл + подпись/хэш" style="endArrow=classic;html=1;" parent="1" source="f542f8e7-1b28-4661-8e19-7487f6c1dcd0" target="8de1d0b7-aa48-457d-b343-15abdcc9a616" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,52 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36" version="28.2.7">
+  <diagram name="Контекст" id="14455901-9701-4f2f-9f14-a133aa6cea9e">
+    <mxGraphModel dx="2328" dy="1322" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1920" pageHeight="1080" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="619c01e4-5248-4729-b4fa-cc7d61377d8b" value="Сайт" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="690" y="170" width="220" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="a74de8e1-8546-4e65-8b01-7bbebe2abc24" value="Интернет-банк" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="1010" y="170" width="220" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="7010baf8-27ba-4968-af7f-eced0ea99ea5" value="Система кол-центра" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="810" y="310" width="240" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="4164e159-617a-4c76-a3d8-3f8bf9973255" value="Реестр ставок" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="820" y="30" width="260" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="5e8295a9-600f-4e4e-ada6-f81eadf88126" value="АБС" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="800" y="460" width="260" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="a92a140a-2af7-4807-976d-66da855f159e" value="Сервис СМС-оркестрации" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="800" y="635" width="260" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="550eb1b0-30a4-44d7-9156-d7c95aa414a6" value="Оператор связи" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="820" y="760" width="220" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="6a1f292c-30c8-49d5-b9a0-1df9998092d7" value="Заявка" style="endArrow=classic;html=1;" parent="1" source="619c01e4-5248-4729-b4fa-cc7d61377d8b" target="7010baf8-27ba-4968-af7f-eced0ea99ea5" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="4062c6a5-5ced-4a91-a0c4-a92d2ec6a6b2" value="Заявка" style="endArrow=classic;html=1;" parent="1" source="a74de8e1-8546-4e65-8b01-7bbebe2abc24" target="7010baf8-27ba-4968-af7f-eced0ea99ea5" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="57fcaaf9-6641-454a-bc12-9bce8d65bfe1" value="Ставки" style="endArrow=classic;html=1;" parent="1" source="4164e159-617a-4c76-a3d8-3f8bf9973255" target="619c01e4-5248-4729-b4fa-cc7d61377d8b" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="2f71a878-40f9-44bb-871e-5a86ee98e7d8" value="Персональные ставки" style="endArrow=classic;html=1;" parent="1" source="4164e159-617a-4c76-a3d8-3f8bf9973255" target="a74de8e1-8546-4e65-8b01-7bbebe2abc24" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f124cd8e-ff2f-45d1-a041-574e564e3e02" value="Создать/подтвердить" style="endArrow=classic;html=1;" parent="1" source="7010baf8-27ba-4968-af7f-eced0ea99ea5" target="5e8295a9-600f-4e4e-ada6-f81eadf88126" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="21d2461a-3161-40af-bc4b-26f266c1ed9e" value="События" style="endArrow=classic;html=1;" parent="1" source="5e8295a9-600f-4e4e-ada6-f81eadf88126" target="a92a140a-2af7-4807-976d-66da855f159e" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="440b6e64-d15f-42f1-bfd6-384c873cdfa4" value="СМС" style="endArrow=classic;html=1;" parent="1" source="a92a140a-2af7-4807-976d-66da855f159e" target="550eb1b0-30a4-44d7-9156-d7c95aa414a6" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

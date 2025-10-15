@@ -1,0 +1,61 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36" version="28.2.7">
+  <diagram name="Контейнеры" id="accdb0f9-eadd-4524-bc17-80072cefa7a1">
+    <mxGraphModel dx="1397" dy="793" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1920" pageHeight="1080" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="d80b3083-8367-48ab-87bd-7cf85b701b9d" value="ИБ UI (ASP.NET 4.5)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="10" y="60" width="260" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="1241b9f9-8d2b-4a00-a4fa-51ee65963e03" value="Сайт UI (PHP+React)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="1000" y="60" width="260" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="4a6c0353-2002-4650-822f-11e1ff552646" value="CC API (Spring)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="390" y="440" width="260" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="4dc4ebc7-fb79-4110-9ff5-cd6bc4fe755e" value="CC DB (PostgreSQL)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="610" y="220" width="260" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="07c13342-e8a1-48da-9144-f0fe9c42c76f" value="АБС (Oracle, PL/SQL)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="390" y="620" width="260" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="f0eee471-3bb8-40d7-838a-e781089534f3" value="СМС-оркестрация (Spring)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="800" y="620" width="260" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="82e81e53-d00b-42d4-a6e6-f25ddbec2a9a" value="POST /applications" style="endArrow=classic;html=1;" parent="1" source="d80b3083-8367-48ab-87bd-7cf85b701b9d" target="4a6c0353-2002-4650-822f-11e1ff552646" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="564d0854-0d99-4a7e-a400-f133a31ac509" value="POST /applications" style="endArrow=classic;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="1241b9f9-8d2b-4a00-a4fa-51ee65963e03" target="4a6c0353-2002-4650-822f-11e1ff552646" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3700601b-254d-4fd3-a9aa-f259d788a8ff" value="GET /rates (ro)" style="endArrow=classic;html=1;" parent="1" source="39b23e27-36a9-4165-aa20-7b68c94bc824" target="d80b3083-8367-48ab-87bd-7cf85b701b9d" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="d9143aef-cd2a-4b30-8494-b29ea15475e2" value="GET /rates (ro)" style="endArrow=classic;html=1;" parent="1" source="39b23e27-36a9-4165-aa20-7b68c94bc824" target="1241b9f9-8d2b-4a00-a4fa-51ee65963e03" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="d9fef0f3-1b0d-411d-94e2-ea1f6d7be6f2" value="write/read заявки/ставки" style="endArrow=classic;html=1;entryX=0.106;entryY=0.973;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" source="4a6c0353-2002-4650-822f-11e1ff552646" target="4dc4ebc7-fb79-4110-9ff5-cd6bc4fe755e" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cd723703-3b51-4d51-a4a4-93bcb061a9aa" value="репозиторий/кэш" style="endArrow=classic;html=1;" parent="1" source="39b23e27-36a9-4165-aa20-7b68c94bc824" target="4a6c0353-2002-4650-822f-11e1ff552646" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="2f166647-b64d-48f0-a82d-81b3683b42bf" value="адаптер/интеграция" style="endArrow=classic;html=1;" parent="1" source="4a6c0353-2002-4650-822f-11e1ff552646" target="07c13342-e8a1-48da-9144-f0fe9c42c76f" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="efe3347d-1492-46aa-af74-6874fb6942b4" value="events" style="endArrow=classic;html=1;" parent="1" source="07c13342-e8a1-48da-9144-f0fe9c42c76f" target="f0eee471-3bb8-40d7-838a-e781089534f3" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="-oslF-YGFyElcz7xtoJe-1" value="" style="endArrow=classic;html=1;exitX=0;exitY=0.25;exitDx=0;exitDy=0;" edge="1" parent="1" source="4dc4ebc7-fb79-4110-9ff5-cd6bc4fe755e" target="39b23e27-36a9-4165-aa20-7b68c94bc824">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="499" y="330" as="sourcePoint" />
+            <mxPoint x="492" y="150" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="39b23e27-36a9-4165-aa20-7b68c94bc824" value="Реестр ставок (MS SQL/Oracle)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="390" y="60" width="260" height="90" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
