@@ -1,0 +1,71 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" modified="2025-10-15" agent="python" version="28.2.7"><diagram name="Схема интеграций" id="b323f887-52f0-481b-8f33-20b19ecf743b"><mxGraphModel dx="1397" dy="793" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1920" pageHeight="1080" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="6bb848a2-a102-4cfd-aa13-4789b4d03ef0" value="Схема интеграций (MVP)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e6eefc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="40" y="20" width="600" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="216403a5-dd8e-4780-987a-37b2118cbb7c" value="Сайт (PHP+React)&#10;Публичные ставки, заявка" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="60" y="100" width="220" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="194dbb0b-6765-4dbb-b7ad-c8c664d956c3" value="Интернет-банк (ASP.NET 4.5)&#10;Перс. ставки, заявка" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="420" y="200" width="220" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="a98b1a57-3acd-42fa-b35f-7c57c0b69c72" value="Сервис СМС-оркестрации" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="900" y="385" width="220" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="a8b933fc-8777-49f0-b9b5-7cc3faafa67e" value="Оператор (внешний)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="900" y="520" width="220" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="49c0faeb-d721-4744-80f9-ef28c1e1d08c" value="КЦ API (Spring)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="400" y="380" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="a108e3bf-8c52-4eff-91b1-52d8ec58ef7b" value="КЦ DB (PostgreSQL)&lt;br&gt;Read-store ставок, заявки" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="410" y="520" width="260" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="e5914ab8-d556-410f-8883-b3c4ad8d02e1" value="АБС (Delphi/Oracle)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="660" y="220" width="260" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="2c0a29bd-f7be-4f5b-b45e-6bb45f1116ae" value="Реестр ставок (MS SQL/Oracle)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="660" y="100" width="260" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="a7d0a0ba-5a8f-4a1f-ac18-e70db9c9a04c" value="Партнёрский КЦ (внешний)&lt;br&gt;Импорт файлов ставок" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="1140" y="90" width="260" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="ce322693-8dd3-4217-8f3d-96db16b89bd8" value="Заявка (REST/TLS)" style="endArrow=classic;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="216403a5-dd8e-4780-987a-37b2118cbb7c" target="49c0faeb-d721-4744-80f9-ef28c1e1d08c" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="1ef1e036-407d-4d0e-ad8e-ab96d021cbe0" value="Заявка (REST/TLS)" style="endArrow=classic;html=1;" parent="1" source="194dbb0b-6765-4dbb-b7ad-c8c664d956c3" target="49c0faeb-d721-4744-80f9-ef28c1e1d08c" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="38db28d0-ea9d-46da-b4aa-aa12278cf731" value="Ставки (GET)" style="endArrow=classic;html=1;" parent="1" source="2c0a29bd-f7be-4f5b-b45e-6bb45f1116ae" target="216403a5-dd8e-4780-987a-37b2118cbb7c" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f3acb85b-f4c7-4bc7-a241-88e6e33e84f6" value="Перс. ставки (GET)" style="endArrow=classic;html=1;" parent="1" source="2c0a29bd-f7be-4f5b-b45e-6bb45f1116ae" target="194dbb0b-6765-4dbb-b7ad-c8c664d956c3" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ad194e87-1401-46f8-80cb-fa0284947acc" value="CRUD заявки/кэш ставок" style="endArrow=classic;html=1;" parent="1" source="49c0faeb-d721-4744-80f9-ef28c1e1d08c" target="a108e3bf-8c52-4eff-91b1-52d8ec58ef7b" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="5b7fc79e-abbb-48e4-8b35-4d3faf9c0572" value="Чтение ставок (pull)" style="endArrow=classic;html=1;" parent="1" source="a108e3bf-8c52-4eff-91b1-52d8ec58ef7b" target="49c0faeb-d721-4744-80f9-ef28c1e1d08c" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="efcde96e-339c-4f52-96f6-6d5673f38f13" value="Создать/подтв. в АБС" style="endArrow=classic;html=1;" parent="1" source="49c0faeb-d721-4744-80f9-ef28c1e1d08c" target="e5914ab8-d556-410f-8883-b3c4ad8d02e1" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="67e4c940-3791-48e5-9c36-49fae206baa3" value="Синхронизация ставок" style="endArrow=classic;html=1;" parent="1" source="e5914ab8-d556-410f-8883-b3c4ad8d02e1" target="2c0a29bd-f7be-4f5b-b45e-6bb45f1116ae" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="448872c0-2711-4ecd-9a95-bebf1bbdfbde" value="События: ставка/открытие" style="endArrow=classic;html=1;" parent="1" source="e5914ab8-d556-410f-8883-b3c4ad8d02e1" target="a98b1a57-3acd-42fa-b35f-7c57c0b69c72" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="40a8ee42-4da2-4616-80d3-ef264a150b89" value="HTTPS/SMPP" style="endArrow=classic;html=1;" parent="1" source="a98b1a57-3acd-42fa-b35f-7c57c0b69c72" target="a8b933fc-8777-49f0-b9b5-7cc3faafa67e" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8825c569-88fb-49e4-846e-01f50081f08a" value="Файлы ставок (CSV/JSON+подпись)" style="endArrow=classic;html=1;" parent="1" source="2c0a29bd-f7be-4f5b-b45e-6bb45f1116ae" target="a7d0a0ba-5a8f-4a1f-ac18-e70db9c9a04c" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram></mxfile>
